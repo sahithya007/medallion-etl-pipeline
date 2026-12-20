@@ -1,0 +1,89 @@
+order_id,order_date,customer,product,region,quantity,unit_price
+1024,2026-08-25,Aarav Traders,Monitor Light Bar,North,2,1999.00
+1036,2026-09-16,InstaBuy,USB-C Hub,South,11,1799.00
+1076,2026-10-28,Aarav Traders,Monitor Light Bar,North,5,1999.00
+1065,2026-10-07,FreshKart,Webcam HD,South,5,2199.00
+1008,2026-08-25,FreshKart,USB-C Hub,North,4,1799.00
+1011,2026-09-14,CityMart,Webcam HD,East,3,2199.00
+1035,2026-09-25,InstaBuy,Monitor Light Bar,South,2,1999.00
+1037,2026-09-28,Junction Electronics,Noise-Cancelling Headphones,West,9,4999.00
+1067,2026-10-01,HomeNeeds,Webcam HD,Central,2,2199.00
+1062,2026-10-28,DigiWorld,Mechanical Keyboard,West,11,2499.00
+1066,2026-10-05,Everline Stores,Noise-Cancelling Headphones,West,7,4999.00
+1060,2026-10-28,InstaBuy,Monitor Light Bar,South,9,1999.00
+1026,2026-08-13,Junction Electronics,Mechanical Keyboard,West,7,2499.00
+1021,2026-08-09,CityMart,Monitor Light Bar,South,3,1999.00
+1033,2026-09-27,Everline Stores,Mechanical Keyboard,South,6,2499.00
+1004,2026-08-08,InstaBuy,Mechanical Keyboard,Central,4,2499.00
+1001,2026-08-24,Everline Stores,Mechanical Keyboard,South,1,2499.00
+1028,2026-09-11,BluePeak Retail,Noise-Cancelling Headphones,East,11,4999.00
+1045,2026-09-19,Junction Electronics,USB-C Hub,West,12,1799.00
+1029,2026-09-15,Aarav Traders,Portable SSD 1TB,East,3,6499.00
+1074,2026-10-20,DigiWorld,Noise-Cancelling Headphones,East,5,4999.00
+1021,2026-08-09,CityMart,Monitor Light Bar,South,3,1999.00
+1051,2026-09-06,Everline Stores,USB-C Hub,West,7,1799.00
+1050,2026-09-07,InstaBuy,Laptop Stand,West,4,1299.00
+1042,2026-09-03,Aarav Traders,Laptop Stand,South,1,1299.00
+1041,2026-09-19,InstaBuy,Webcam HD,South,1,2199.00
+1009,2026-08-04,FreshKart,Mechanical Keyboard,East,7,2499.00
+1044,2026-09-22,HomeNeeds,Laptop Stand,South,5,1299.00
+1038,2026-09-25,DigiWorld,Laptop Stand,East,9,1299.00
+1077,2026-10-02,Aarav Traders,Portable SSD 1TB,East,5,6499.00
+1049,2026-09-24,FreshKart,Wireless Mouse,North,7,799.00
+9006,2026-10-22, GadgetGully ,  Wireless Mouse, north ,5,799.00
+1034,2026-09-19,BluePeak Retail,Wireless Mouse,North,4,799.00
+1039,2026-09-21,FreshKart,Portable SSD 1TB,West,11,6499.00
+9001,2026-09-03,,USB-C Hub,West,2,1799.00
+1023,2026-08-08,CityMart,Portable SSD 1TB,Central,6,6499.00
+1030,2026-09-04,Everline Stores,USB-C Hub,Central,9,1799.00
+1013,2026-08-03,DigiWorld,Laptop Stand,North,5,1299.00
+9003,2026-08-19,FreshKart,Wireless Mouse,North,-4,799.00
+1031,2026-09-12,CityMart,Laptop Stand,Central,3,1299.00
+1003,2026-08-14,Aarav Traders,Mechanical Keyboard,North,10,2499.00
+1025,2026-08-06,GadgetGully,USB-C Hub,Central,11,1799.00
+1007,2026-08-14,FreshKart,USB-C Hub,East,12,1799.00
+1057,2026-10-24,InstaBuy,Portable SSD 1TB,West,12,6499.00
+1018,2026-08-08,Aarav Traders,Webcam HD,East,1,2199.00
+1059,2026-10-11,Aarav Traders,Wireless Mouse,North,12,799.00
+1043,2026-09-28,FreshKart,Mechanical Keyboard,North,1,2499.00
+1064,2026-10-03,GadgetGully,Wireless Mouse,Central,10,799.00
+1022,2026-08-19,GadgetGully,Noise-Cancelling Headphones,Central,12,4999.00
+1061,2026-10-03,CityMart,Wireless Mouse,North,9,799.00
+1054,2026-10-14,HomeNeeds,Laptop Stand,West,3,1299.00
+9004,05/10/2026,HomeNeeds,Monitor Light Bar,South,2,1999.00
+1068,2026-10-18,DigiWorld,Mechanical Keyboard,Central,2,2499.00
+1012,2026-08-07,BluePeak Retail,Webcam HD,North,10,2199.00
+1058,2026-10-10,DigiWorld,USB-C Hub,North,4,1799.00
+1052,2026-09-15,InstaBuy,Laptop Stand,North,2,1299.00
+1011,2026-08-03,InstaBuy,Mechanical Keyboard,East,7,2499.00
+1078,2026-10-09,CityMart,USB-C Hub,West,11,1799.00
+1016,2026-08-24,DigiWorld,USB-C Hub,South,9,1799.00
+9002,2026-10-11,DigiWorld,Laptop Stand,,1,1299.00
+1006,2026-08-19,Everline Stores,Laptop Stand,North,8,1299.00
+9005,2026-13-40,InstaBuy,Portable SSD 1TB,Central,1,6499.00
+1063,2026-10-08,Junction Electronics,Mechanical Keyboard,Central,10,2499.00
+1053,2026-10-18,Aarav Traders,Wireless Mouse,North,11,799.00
+1069,2026-10-12,BluePeak Retail,Noise-Cancelling Headphones,South,3,4999.00
+1014,2026-08-15,FreshKart,Portable SSD 1TB,South,5,6499.00
+1032,2026-09-11,HomeNeeds,Wireless Mouse,North,10,799.00
+1027,2026-09-28,Aarav Traders,Noise-Cancelling Headphones,North,9,4999.00
+1046,2026-09-26,GadgetGully,Laptop Stand,South,8,1299.00
+1073,2026-10-24,InstaBuy,Mechanical Keyboard,South,2,2499.00
+1047,2026-09-22,GadgetGully,Mechanical Keyboard,East,2,2499.00
+1040,2026-09-08,DigiWorld,Monitor Light Bar,North,2,1999.00
+1006,2026-08-19,Everline Stores,Laptop Stand,North,8,1299.00
+1017,2026-08-09,InstaBuy,Monitor Light Bar,South,7,1999.00
+1056,2026-10-09,HomeNeeds,Wireless Mouse,East,7,799.00
+1019,2026-08-03,DigiWorld,Portable SSD 1TB,Central,5,6499.00
+9007,2026-09-27,Everline Stores,Mechanical Keyboard,East,2,
+1075,2026-10-21,Everline Stores,Laptop Stand,Central,11,1299.00
+1048,2026-09-15,Aarav Traders,Portable SSD 1TB,North,7,6499.00
+1005,2026-08-07,InstaBuy,Wireless Mouse,West,9,799.00
+1070,2026-10-06,HomeNeeds,Webcam HD,Central,5,2199.00
+1020,2026-08-21,HomeNeeds,Webcam HD,West,4,2199.00
+1010,2026-08-24,HomeNeeds,Noise-Cancelling Headphones,Central,1,4999.00
+1015,2026-08-07,Everline Stores,Webcam HD,North,6,2199.00
+1002,2026-08-24,BluePeak Retail,Laptop Stand,Central,3,1299.00
+1072,2026-10-04,CityMart,Noise-Cancelling Headphones,East,11,4999.00
+1055,2026-10-02,CityMart,Laptop Stand,West,7,1299.00
+1071,2026-10-26,InstaBuy,Noise-Cancelling Headphones,North,10,4999.00
